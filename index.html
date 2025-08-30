@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Startup Cafe Bengaluru</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <h1>Startup Cafe</h1>
+          <p class="sub">Bengaluru</p>
+        </div>
+        <nav class="main-nav">
+          <a href="#about">About</a>
+          <a href="#menu">Menu</a>
+          <a href="#events">Events</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="cta" href="#menu">Order Now</a>
+        <button id="cartToggle" class="cart-btn" aria-label="Open cart">🧺 <span id="cartCount">0</span></button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Fresh coffee. Local flavors. Cozy vibes.</h2>
+          <p>Located in the heart of Bengaluru. Drop by for breakfast, brunch, or an evening coffee with friends.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#menu">See Menu</a>
+            <a class="btn ghost" href="#contact">Reserve a Table</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="images/cafe-interior.jpg" alt="Cafe interior" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section id="about" class="container about">
+        <div class="about-grid">
+          <div>
+            <h3>Our Story</h3>
+            <p>Startup Cafe began as a dream to bring together great coffee and community. We source beans from local roasters and prepare every cup with care.</p>
+            <p>Our kitchen focuses on fresh ingredients, seasonal produce, and neighborhood favorites with a modern twist.</p>
+          </div>
+          <div>
+            <h3>Location & Hours</h3>
+            <p>Address: 123 Brigade Road, Bengaluru, Karnataka</p>
+            <p>Hours: Mon–Fri: 8am–9pm • Sat–Sun: 8am–10pm</p>
+            <p>WiFi available • Outdoor seating • Pet friendly</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="container menu">
+        <h3>Menu</h3>
+        <p class="muted">Click any item to view details or add to order.</p>
+
+        <div class="menu-grid" id="menuGrid">
+          <!-- Menu items injected by script -->
+        </div>
+      </section>
+
+      <!-- featured section -->
+      <section id="featured" class="container featured">
+        <h3>Chef's Picks</h3>
+        <p class="muted">Seasonal favorites curated by our chef — try them today.</p>
+        <div class="featured-grid">
+          <div class="featured-card">Avocado Toast <span class="price">₹220</span></div>
+          <div class="featured-card">Filter Coffee <span class="price">₹120</span></div>
+          <div class="featured-card">Veg Biryani Bowl <span class="price">₹260</span></div>
+        </div>
+      </section>
+
+      <section id="events" class="container events">
+        <h3>Events & Workshops</h3>
+        <ul>
+          <li>Sunday Acoustic: Live music every Sunday 5–8pm</li>
+          <li>Barista Basics: Monthly coffee-making workshop</li>
+          <li>Weekend Brunch Club: Special menu every Saturday</li>
+        </ul>
+      </section>
+
+      <!-- gallery -->
+      <section id="gallery" class="container">
+        <h3>Glimpses of Startup Cafe</h3>
+        <div class="gallery-grid">
+          <img src="https://placehold.co/600x400/f6d4c9/c85a3d?text=Latte+Art" alt="Latte art">
+          <img src="https://placehold.co/600x400/f6d4c9/c85a3d?text=Brunch+Spread" alt="Brunch spread">
+          <img src="https://placehold.co/600x400/f6d4c9/c85a3d?text=Cozy+Corner" alt="Cozy corner of the cafe">
+          <img src="https://placehold.co/600x400/f6d4c9/c85a3d?text=Evening+Vibes" alt="Cafe in the evening">
+        </div>
+      </section>
+
+      <!-- testimonials -->
+      <section id="testimonials" class="container">
+        <h3>What Our Customers Say</h3>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <img src="https://placehold.co/80x80/f6d4c9/c85a3d?text=😊" alt="Customer avatar">
+            <p>"The best filter coffee in Bengaluru! The vibe is perfect for working or just hanging out."</p>
+            <cite>— Ananya R.</cite>
+          </div>
+          <div class="testimonial-card">
+            <img src="https://placehold.co/80x80/f6d4c9/c85a3d?text=😎" alt="Customer avatar">
+            <p>"I love the Avocado Toast and the weekend brunch menu is fantastic. A must-visit spot."</p>
+            <cite>— Vikram S.</cite>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="container contact">
+        <h3>Contact & Reservations</h3>
+        <form id="contactForm">
+          <label>Name
+            <input type="text" name="name" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" required>
+          </label>
+          <label>Message
+            <textarea name="message" rows="4"></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send</button>
+          </div>
+        </form>
+
+        <div class="contact-info">
+          <p><strong>Phone:</strong> +91 98765 43210</p>
+          <p><strong>Email:</strong> hello@startupcafe.in</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© Startup Cafe Bengaluru — Made with love</p>
+        <nav class="footer-nav">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </nav>
+      </div>
+    </footer>
+
+    <div id="modal" class="modal hidden">
+      <div class="modal-content">
+        <button id="modalClose" class="modal-close">×</button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <!-- cart panel -->
+    <aside id="cartPanel" class="cart-panel hidden" aria-hidden="true">
+      <header class="cart-header">
+        <h4>Your Order</h4>
+        <button id="closeCart" class="modal-close">×</button>
+      </header>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total">Total: <span id="cartTotal">₹0</span></div>
+        <div class="cart-actions">
+          <button id="clearCart" class="btn ghost">Clear</button>
+          <button id="checkout" class="btn primary">Checkout</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- scripts -->
+    <script src="js/menu.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
